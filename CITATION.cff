@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Prime peaks and a proof of Benfield and Lippard's oscillation conjecture"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/benfield-lippard-2025-exception-set-oscillation?version=2"
+license: "CC-BY-4.0"

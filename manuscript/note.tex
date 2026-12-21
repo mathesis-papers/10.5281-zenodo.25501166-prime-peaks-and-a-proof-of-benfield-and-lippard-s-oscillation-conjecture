@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Prime peaks and a proof of Benfield and Lippard's oscillation conjecture},
+  pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Positive power sums and numerical semigroups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\leanref}[2]{\href{https://github.com/the-omega-institute/trureturing/blob/daf186cf68fbe752c9843d18f12b2df5819baf86/D5/S3/Arith/Additive/BenfieldLippard/#1.lean}{\texttt{#2}}}
+\title{Prime peaks and a proof of Benfield and Lippard's oscillation conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Benfield and Lippard's Conjecture~10.5
+\cite[\S10.1, p.~10]{BL} (arXiv:2404.08193v2) by combining a count in
+residue classes with Zeng's bound for odd exponents \cite[claim 132, 24 July 2026]{Z}.
+The number of stable exceptions to representation by sums of positive
+powers has a strict local maximum at $p-1$ for every prime $p\ge7$.
+Its value there is $(p-1)p^{p-1}/2+O(p^{p-2})$.
+The ratio to either neighbor grows faster than any fixed exponential in $p$.
+\end{abstract}
+
+\section{The question and the size of the peaks}
+For integers $k\ge2$ and $j\ge1$, a positive integer $s$ is exceptional
+if $j+s$ is not a sum of exactly $j$ positive $k$th powers, with repetitions
+allowed. Write $\mathbf B^k$ for the eventual set of such offsets and
+$b_k$ for its size. Benfield and Lippard \cite[Conjecture~10.5, p.~10]{BL}
+conjecture that ``The sequence $|\mathbf B^k|$ for $k=2,3,\ldots$ never
+becomes monotone.'' We locate a family of peaks and estimate their heights.
+
+\begin{theorem}\label{main}
+Let $b_k$ count the positive integers missing from all finite sums of
+$a^k-1$ with integral $a\ge1$, for $k\ge2$. For every prime $p\ge7$,
+put $D=p^{p-1}$ and $H=(p-1)(D-2)/2$. Then
+\begin{equation}\label{height}
+ H\le b_{p-1}< H+3D/p,\qquad b_{p-1}>\max\{b_{p-2},b_p\}.
+\end{equation}
+For primes $p\ge29$ we have
+\begin{equation}\label{ratio}
+ \frac{b_{p-1}}{\max\{b_{p-2},b_p\}}>
+ \frac14\left(\frac{\sqrt p}{5}\right)^p .
+\end{equation}
+\end{theorem}
+
+To identify the two descriptions of $b_k$, let $S_k$ be the set of
+these sums, including $0$. Subtracting one from each summand shows that
+$j+s$ is representable exactly when $s$ is a sum of at most $j$ positive
+shifts. Pad with $1^k$ to obtain the prescribed length. Thus the exception
+sets decrease to the positive gaps of $S_k$. By Zenkin's theorem
+\cite{Zenkin}, in the form quoted in \cite[Theorem~1.1, p.~2]{BL},
+some fixed length leaves just finitely many exceptions. Each of these
+outside the intersection disappears at a finite length, so the sets
+stabilize. The least positive shift is $2^k-1$, hence $b_k>0$.
+
+The same $S_k$ occurs in cube subdivisions. Replacing a cube by
+$a^k$ smaller cubes increases the count by $a^k-1$. For odd $k\ge201$,
+Star Fleet Math \cite{SF} proves that $S_k$ contains every integer from
+$k2^k\lceil49k/100\rceil^k$ onward. This already gives oscillation when
+paired with the lower bound in \eqref{height}, since $2\lceil49p/100\rceil
+\le0.99p$ for $p\ge201$ and $p(0.99)^p\to0$. We use the smaller cutoff
+of Zeng \cite{Z} to compare the neighbors. To estimate the peak itself,
+we divide the small shifts by $p$ and bound the remaining gaps separately
+in every residue class.
+
+\section{Counting by residue at the peak}
+We use an elementary conductor bound. If a finite set of
+positive integers has gcd one, contains $A$, and has maximum $W$, every
+integer at least $(A-1)W$ is a sum of its elements. Indeed, the reachable
+residues modulo $A$ form a subgroup (inverses are positive multiples)
+and thus fill the group by the gcd condition. A shortest sum reaching a
+given residue has no repeated partial sums modulo $A$, including the
+initial zero. It uses at most $A-1$ terms. Add copies of $A$ as needed.
+
+Fix a prime $p\ge7$, write $d=p-1$, $D=p^d$, and put $h=(p+1)/2$.
+Following the Fermat argument of Benfield and Lippard
+\cite[Theorem~10.7, pp.~10--11]{BL}, a shift is zero modulo $p$ unless
+its base is divisible by $p$, in which case it is $-1$ modulo $p$ and at least
+$D-1$. In the class $-r$ for $0\le r<p$, the smallest sum is therefore
+$r(D-1)$, attained with $r$ copies of the shift at base $p$. The number
+of nonnegative integers in that class below this minimum is
+$\lfloor r(D-1)/p\rfloor$. As the remainders permute $0,\ldots,p-1$,
+the total number of gaps below the respective minima is
+\[
+ \sum_{r=0}^{p-1}\left\lfloor\frac{r(D-1)}p\right\rfloor
+ =\frac{(p-1)(D-2)}2=H .
+\]
+
+To bound the excess, we claim that
+\begin{equation}\label{normalized}
+ \gcd_{2\le a\le h}\frac{a^d-1}{p}=1 .
+\end{equation}
+If a prime $q$ divides all the quotients, then $q>h$ (take $a=q$
+otherwise). The $d$th roots of unity modulo $q$ include $1,\ldots,h$.
+If $q<p$, this subgroup has more than $d/2$ elements and its order
+divides $d$ by cyclicity, forcing order $d>q-1$. If $q>p$, the distinct residues
+$\pm1,\ldots,\pm h$ give $p+1$ roots of a polynomial of degree $d$.
+Finally, $q=p$ would make both $h$ and $1-h$ roots modulo $p^2$,
+since $d$ is even. But $1-h=h-p$, and
+$(h-p)^d-h^d\equiv-dph^{d-1}\not\equiv0\pmod{p^2}$.
+
+Apply the conductor bound to the quotients in \eqref{normalized}. They
+generate every integer at least
+\[
+ C=\left(\frac{2^d-1}p-1\right)\frac{h^d-1}p
+ <\frac{(p+1)^d}{p^2}<\frac{3D}{p^2},
+\]
+using $(1+1/p)^p<e<3$. Above the minimum in class $-r$, each
+$r(D-1)+pt$ with integral $t\ge C$ thus lies in $S_d$. At most $pC$
+additional gaps remain. This proves the height estimate, including the
+asymptotic formula in the abstract.
+
+\section{The two neighbors}
+For odd $k\ge3$ and $m>2\sqrt k$, Zeng
+\cite[claim 132, Notes]{Z} proves
+$\gcd_{2\le a\le m}(a^k-1)=1$. Here is the reduced-fraction argument,
+with a direct treatment of small primes. A common prime divisor $q$
+would exceed $m$. If $q\le m^2$, write $q=um+r$ with $1\le u\le m$
+and $0<r<m$ by primality. Both $um$ and $r$ would be $k$th roots of
+unity modulo $q$. They are negatives of each other, impossible for odd
+$k$ and odd $q$.
+
+If $q>m^2$, all reduced fractions $a/b$ with $1\le a,b\le m$ give
+distinct roots modulo $q$, since cross-products are smaller than $q$.
+The number of pairs with a common divisor greater than one is at most
+\[
+ \sum_{i=2}^m\lfloor m/i\rfloor^2
+ \le m^2\left(\frac14+\sum_{i=3}^m\frac1{i(i-1)}\right)<3m^2/4 .
+\]
+This leaves more than $m^2/4>k$ roots, a contradiction.
+
+For $k=p-2,p$ and prime $p\ge29$ take $m=\lceil2\sqrt p\rceil$.
+Since $p$ is nonsquare, the gcd estimate and the conductor bound give
+\[
+ b_k\le U(k,m):=(2^k-2)(m^k-1)<(2m)^k\le(5\sqrt p)^p .
+\]
+Now $H>p^p/4$ since $(1-1/p)(1-2/D)>1/2$ for $p\ge7$.
+This proves \eqref{ratio}, whose right side exceeds one since
+$(29/25)^{10}>4$. For $p\ge193$ it also exceeds $(3/2)^p/(2p)$.
+
+For $p=7,11,13,17,19,23$ use $m=5$ when $k=11,23$ and $m=3$
+otherwise. The following are the integer quotients $\lfloor H/U(k,m)\rfloor$
+capped at $10$. In each case the gcd through $m$ is one and $H>U(k,m)$.
+\[
+\begin{array}{c|rrrrrr}
+p&7&11&13&17&19&23\\ \hline
+k=p-2&10&10&10&10&10&10\\
+k=p&1&1&10&10&10&10
+\end{array}
+\]
+These finite comparisons, reproduced by \texttt{verify.py}, complete
+Theorem~\ref{main}. Arbitrarily large primes give both a strict rise and
+a strict fall beyond any prescribed index.
+
+\paragraph{Proof coverage.}
+In Lean, \leanref{Result}{BenfieldLippard.conjecture\_10\_5} proves
+finite stabilization and both strict changes in every tail. The same file
+proves the peak comparisons for $p\ge193$ in \texttt{prime\_peak}.
+The supporting bounds are \leanref{EvenBound}{even\_lower}
+($2b_{p-1}\ge p^{p-1}$ for primes $p\ge5$) and
+\leanref{OddBound}{odd\_upper} ($2b_k<p^{p-1}$ for odd $3\le k\le p$
+and $p\ge193$). The height, ratio and lower cutoff in Theorem~\ref{main}
+have the proofs above.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BL} Brennan Benfield and Oliver Lippard,
+\emph{Integers that are not the sum of positive powers},
+\href{https://arxiv.org/abs/2404.08193v2}{arXiv:2404.08193v2}, 31 March 2025.
+\bibitem{SF} Star Fleet Math,
+\href{https://starfleetmath.com/}{Erd\H{o}s Problem \#769}, 14 July 2026.
+\href{https://starfleetmath.com/downloads/verify/erdos-769/erdos-769-solution.zip}{Solution},
+\texttt{dense\_regularIncrement\_conductor}.
+\bibitem{Zenkin} A.\ A.\ Zenkin,
+\emph{Waring's problem from the standpoint of the cognitive interactive computer graphics},
+Math. Comput. Modelling \textbf{13} (1990), no.~11, 9--25.
+\href{https://doi.org/10.1016/0895-7177(90)90060-Z}{doi:10.1016/0895-7177(90)90060-Z}.
+\bibitem{Z} Jeffrey Zeng,
+\href{https://www.erdosproblems.com/forum/thread/769/proof-claims\#proof-claim-132}{Erd\H{o}s Problems, problem 769, claim 132},
+Summary and Notes, 24 July 2026.
+\end{thebibliography}
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}

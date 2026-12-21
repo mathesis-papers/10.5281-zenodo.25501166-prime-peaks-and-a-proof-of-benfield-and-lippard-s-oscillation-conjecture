@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:benfield-lippard-2025-exception-set-oscillation:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "daf186cf68fbe752c9843d18f12b2df5819baf86",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/daf186cf68fbe752c9843d18f12b2df5819baf86/D5/S3/Arith/Additive/BenfieldLippard/Result.lean"
+      },
+      "lineage": "collected:benfield-lippard-2025-exception-set-oscillation:s1",
+      "macros": {
+        "\\leanref": "\\href{https://github.com/the-omega-institute/trureturing/blob/daf186cf68fbe752c9843d18f12b2df5819baf86/D5/S3/Arith/Additive/BenfieldLippard/#1.lean}{\\texttt{#2}}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "benfield-lippard-2025-exception-set-oscillation",
+      "scope": "in_scope",
+      "statement": "Let $b_k$ count the positive integers missing from all finite sums of\n$a^k-1$ with integral $a\\ge1$, for $k\\ge2$. For every prime $p\\ge7$,\nput $D=p^{p-1}$ and $H=(p-1)(D-2)/2$. Then\n\\begin{equation}\n H\\le b_{p-1}< H+3D/p,\\qquad b_{p-1}>\\max\\{b_{p-2},b_p\\}.\n\\end{equation}\nFor primes $p\\ge29$ we have\n\\begin{equation}\n \\frac{b_{p-1}}{\\max\\{b_{p-2},b_p\\}}>\n \\frac14\\left(\\frac{\\sqrt p}{5}\\right)^p .\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Prime peaks and a proof of Benfield and Lippard's oscillation conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "benfield-lippard-2025-exception-set-oscillation"
+    }
+  ]
+}

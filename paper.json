@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 61462,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ce3458bbeef2f0a47423cbe033b946982a5a0faa0976c1dd57e85855c22e4120",
+      "sha256": "ce3458bbeef2f0a47423cbe033b946982a5a0faa0976c1dd57e85855c22e4120"
+    },
+    "source": {
+      "bytes": 7244,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6d665bc2fdf99d4579f0c94407360ea542bbe6610ec66867679484045c2934ed",
+      "sha256": "6d665bc2fdf99d4579f0c94407360ea542bbe6610ec66867679484045c2934ed"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Benfield and Lippard’s Conjecture 10.5 (§10.1, p. 10, arXiv:2404.08193v2) by combining a count in residue classes with Jeffrey Zeng’s bound for odd exponents (Erdős Problems, problem 769, claim 132, 24 July 2026). The number of stable exceptions to representation by sums of positive powers has a strict local maximum at p−1 for every prime p≥7. Its value there is (p−1)p^(p−1)/2 + O(p^(p−2)). The ratio to either neighbor grows faster than any fixed exponential in p.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "daf186cf68fbe752c9843d18f12b2df5819baf86",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/daf186cf68fbe752c9843d18f12b2df5819baf86/D5/S3/Arith/Additive/BenfieldLippard/Result.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 61462,
+      "sha256": "ce3458bbeef2f0a47423cbe033b946982a5a0faa0976c1dd57e85855c22e4120",
+      "url": "/api/v1/collected-papers/benfield-lippard-2025-exception-set-oscillation/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T18:35:00.591774217Z",
+    "record": "benfield-lippard-2025-exception-set-oscillation",
+    "repository_name": "10.5281-zenodo.25501166-prime-peaks-and-a-proof-of-benfield-and-lippard-s-oscillation-conjecture",
+    "source": {
+      "bytes": 7244,
+      "sha256": "6d665bc2fdf99d4579f0c94407360ea542bbe6610ec66867679484045c2934ed",
+      "url": "/api/v1/collected-papers/benfield-lippard-2025-exception-set-oscillation/files/source?version=2"
+    },
+    "title": "Prime peaks and a proof of Benfield and Lippard's oscillation conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T18:35:00.591774217Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "benfield-lippard-2025-exception-set-oscillation"
+  }
+}

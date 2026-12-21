@@ -1,0 +1,15 @@
+p=7, k=5, m=3, capped quotient=10
+p=7, k=7, m=3, capped quotient=1
+p=11, k=9, m=3, capped quotient=10
+p=11, k=11, m=5, capped quotient=1
+p=13, k=11, m=5, capped quotient=10
+p=13, k=13, m=3, capped quotient=10
+p=17, k=15, m=3, capped quotient=10
+p=17, k=17, m=3, capped quotient=10
+p=19, k=17, m=3, capped quotient=10
+p=19, k=19, m=3, capped quotient=10
+p=23, k=21, m=3, capped quotient=10
+p=23, k=23, m=5, capped quotient=10
+Small primes checked: [7, 11, 13, 17, 19, 23]
+Both adjacent comparisons and peak bounds hold for 92 primes from 7 through 499.
+Exponential ratio bound holds for 52 primes from 193 through 499.
