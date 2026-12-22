@@ -5,13 +5,15 @@
 We prove Benfield and Lippard’s Conjecture 10.5 (§10.1, p. 10, arXiv:2404.08193v2) by combining a count in residue classes with Jeffrey Zeng’s bound for odd exponents (Erdős Problems, problem 769, claim 132, 24 July 2026). The number of stable exceptions to representation by sums of positive powers has a strict local maximum at p−1 for every prime p≥7. Its value there is (p−1)p^(p−1)/2 + O(p^(p−2)). The ratio to either neighbor grows faster than any fixed exponential in p.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25501167](https://doi.org/10.5281/zenodo.25501167)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25501166](https://doi.org/10.5281/zenodo.25501166)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [benfield-lippard-2025-exception-set-oscillation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/benfield-lippard-2025-exception-set-oscillation?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Prime peaks and a proof of Benfield and Lippard's oscillation conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/benfield-lippard-2025-exception-set-oscillation?version=2
+Haobo Ma, Wenlin Zhang (2026). Prime peaks and a proof of Benfield and Lippard's oscillation conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25501167
 
 ## Statement progress
 
